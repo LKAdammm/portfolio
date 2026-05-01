@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>C7 — Collecter, suivre et orienter des demandes · Adam Cohen</title>
+  <meta name="description" content="C7 — Collecter, suivre et orienter des demandes. Portfolio BTS SIO SISR." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=2" />
+</head>
+<body>
+  <div class="bg-mesh"></div>
+  <div class="bg-grid"></div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5cf2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 18 L10 6 L15 18 M7 14 H13"/>
+            <circle cx="18" cy="8" r="1.5" fill="#5cf2ff"/>
+          </svg>
+        </span>
+        <span class="name-row">
+          <span class="name">Adam Cohen</span>
+          <span class="sep">·</span>
+          <span class="role">BTS SIO · SISR</span>
+        </span>
+      </a>
+      <button class="nav-burger" aria-label="menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav-links">
+        <a class="nav-link" href="../index.html">Accueil</a>
+        <a class="nav-link" href="c1.html">C1</a>
+        <a class="nav-link active" href="c7.html">C7</a>
+        <a class="nav-link" href="c11.html">C11</a>
+        <a class="nav-link" href="c14.html">C14</a>
+        <a class="nav-link" href="c17.html">C17</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container skill-hero">
+      <div class="reveal" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+        <span class="code-big">C7</span>
+        <span class="mono" style="color:var(--text-dim)">// Bloc 1 — Support &amp; mise à disposition</span>
+      </div>
+      <h1 class="reveal">Collecter, suivre et orienter des demandes</h1>
+      <p class="lede reveal">Sur la base de l'instance GLPI déployée en C1, j'ai configuré le module <strong>Service Desk</strong> pour recevoir, qualifier et router les demandes des utilisateurs. L'objectif est de simuler un véritable processus ITSM avec catégorisation, affectation et SLA.</p>
+    </section>
+
+    <section class="container skill-body">
+      <div class="skill-cols">
+        <!-- Sidebar : contexte & techno -->
+        <aside class="side-meta reveal">
+          <div class="side-card">
+            <h3>Objectifs</h3>
+            <ul>
+            <li>Mettre en place un point d'entrée unique pour les utilisateurs</li>
+            <li>Qualifier et catégoriser les demandes (incident / requête)</li>
+            <li>Router automatiquement vers le bon technicien</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Réalisations</h3>
+            <ul>
+            <li>Création des <strong>entités</strong>, <strong>profils</strong> et <strong>habilitations</strong></li>
+            <li>Définition des <strong>catégories ITIL</strong> (incident, demande, problème)</li>
+            <li>Configuration des <strong>règles métier</strong> d'affectation automatique</li>
+            <li>Création de <strong>modèles de tickets</strong> et de réponses standard</li>
+            <li>Test du parcours utilisateur via l'interface self-service</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>Stack technique</h3>
+            <div class="kvrow"><span class="k">Outil</span><span class="v">GLPI 10 · Service Desk</span></div>
+            <div class="kvrow"><span class="k">Référentiel</span><span class="v">ITIL v4</span></div>
+            <div class="kvrow"><span class="k">Authentification</span><span class="v">LDAP local</span></div>
+            <div class="kvrow"><span class="k">Notifications</span><span class="v">SMTP</span></div>
+          </div>
+        </aside>
+
+        <!-- PDF dominant -->
+        <div class="reveal">
+          <div class="pdf-viewer">
+            <div class="pdf-toolbar">
+              <div class="left">
+                <span class="pill">PDF</span>
+                <span class="filename">Doc_C7.pdf</span>
+              </div>
+              <div class="actions">
+                <a class="pdf-tool-btn" href="#" data-pdf-fullscreen="../assets/pdfs/Doc_C7.pdf" data-pdf-name="Doc_C7.pdf">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg>
+                  Plein écran
+                </a>
+                <a class="pdf-tool-btn" href="../assets/pdfs/Doc_C7.pdf" target="_blank" rel="noopener">Ouvrir ↗</a>
+                <a class="pdf-tool-btn primary" href="../assets/pdfs/Doc_C7.pdf" download>↓ Télécharger</a>
+              </div>
+            </div>
+            <iframe class="pdf-frame" src="../assets/pdfs/Doc_C7.pdf#view=FitH" title="C7 — Collecter, suivre et orienter des demandes"></iframe>
+          </div>
+
+          <p style="margin-top:14px;font-family:var(--font-mono);font-size:11px;color:var(--text-dim);text-align:center">
+            // version texte de secours :
+            <a href="../assets/pdfs/Doc_C7.html" target="_blank" rel="noopener" style="color:var(--accent)">Doc_C7.html</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Pagination prev/next -->
+      <div class="skill-pager reveal" style="margin-top:60px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
+        <a class="nav-card prev" href="c1.html">
+        <span class="dir">← précédent</span>
+        <span class="code">C1</span>
+        <span class="t">Recenser et identifier les ressources numériques</span>
+      </a>
+        <a class="nav-card next" href="c11.html">
+        <span class="dir">suivant →</span>
+        <span class="code">C11</span>
+        <span class="t">Référencer un service en ligne</span>
+      </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div class="foot-col">
+          <div class="nav-brand">
+            <span class="logo-mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5cf2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 18 L10 6 L15 18 M7 14 H13"/>
+                <circle cx="18" cy="8" r="1.5" fill="#5cf2ff"/>
+              </svg>
+            </span>
+            <span class="name-row">
+              <span class="name">Adam Cohen</span>
+              <span class="sep">·</span>
+              <span class="role">BTS SIO · SISR · EFREI</span>
+            </span>
+          </div>
+          <p style="margin-top:14px;color:var(--text-muted);font-size:14px;max-width:380px">Portfolio de compétences — session 2025/2026.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Contact</h4>
+          <a href="mailto:adamcohenlk@gmail.com">adamcohenlk@gmail.com</a>
+          <a href="https://github.com/LKAdammm" target="_blank" rel="noopener">github.com/LKAdammm</a>
+        </div>
+        <div class="foot-col">
+          <h4>Compétences</h4>
+          <a href="c1.html">C1 — Ressources numériques</a>
+          <a href="c7.html">C7 — Demandes &amp; tickets</a>
+          <a href="c11.html">C11 — Service en ligne</a>
+          <a href="c14.html">C14 — Planification</a>
+          <a href="c17.html">C17 — Déploiement</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 Adam Cohen · BTS SIO SISR · EFREI</span>
+        <span>// build · v2.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    .skill-pager .nav-card {
+      display: grid; gap: 4px; padding: 18px 22px;
+      border: 1px solid var(--line); border-radius: var(--radius);
+      background: var(--bg-elev); transition: all .25s;
+    }
+    .skill-pager .nav-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .skill-pager .nav-card.next { text-align: right; }
+    .skill-pager .nav-card .dir { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-dim); }
+    .skill-pager .nav-card .code { font-family: var(--font-mono); font-size: 13px; color: var(--accent); }
+    .skill-pager .nav-card .t { font-family: var(--font-display); font-weight: 600; color: var(--text); font-size: 16px; }
+    @media (max-width: 720px) { .skill-pager { grid-template-columns: 1fr !important; } }
+  </style>
+
+  <script src="../assets/js/site.js"></script>
+  <script src="../assets/js/pdf-viewer.js"></script>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <div id="tweaks-root"></div>
+  <script type="text/babel" src="../assets/js/tweaks-panel.jsx"></script>
+  <script type="text/babel" src="../assets/js/tweaks.jsx"></script>
+</body>
+</html>

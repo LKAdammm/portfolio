@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adam Cohen — Portfolio BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de compétences — BTS SIO option SISR — Adam Cohen, 1ère année EFREI." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+</head>
+<body>
+  <div class="bg-mesh"></div>
+  <div class="bg-grid"></div>
+
+  <!-- NAV — pill style refined -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5cf2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 18 L10 6 L15 18 M7 14 H13"/>
+            <circle cx="18" cy="8" r="1.5" fill="#5cf2ff"/>
+          </svg>
+        </span>
+        <span class="name-row">
+          <span class="name">Adam Cohen</span>
+          <span class="sep">·</span>
+          <span class="role">BTS SIO · SISR</span>
+        </span>
+      </a>
+      <button class="nav-burger" aria-label="menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Accueil</a>
+        <a class="nav-link" href="competences/c1.html">C1</a>
+        <a class="nav-link" href="competences/c7.html">C7</a>
+        <a class="nav-link" href="competences/c11.html">C11</a>
+        <a class="nav-link" href="competences/c14.html">C14</a>
+        <a class="nav-link" href="competences/c17.html">C17</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="reveal">
+          <span class="eyebrow"><span class="dot"></span> Portfolio · Session 2025–2027</span>
+          <h1>Adam Cohen,<br/>portfolio de <span class="accent">compétences</span> SISR.</h1>
+          <p class="lede">Étudiant en BTS SIO option <strong>Solutions d'Infrastructure, Systèmes et Réseaux</strong> à l'EFREI. Ce portfolio rassemble les documentations techniques produites en première année et sert de support à l'épreuve <em>Support et Mise à Disposition de services informatiques</em>.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#competences">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+              Voir les compétences
+            </a>
+            <a class="btn" href="#tableau">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3v5h5M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM9 14h6M9 18h6"/></svg>
+              Tableau de synthèse
+            </a>
+          </div>
+          <div class="tags">
+            <span class="tag-mono">// debian 13</span>
+            <span class="tag-mono">// glpi 10</span>
+            <span class="tag-mono">// apache · mariadb · php</span>
+            <span class="tag-mono">// git</span>
+            <span class="tag-mono">// kanban</span>
+          </div>
+        </div>
+        <div class="hero-panel reveal">
+          <div class="bar">
+            <span class="dots"><span></span><span></span><span></span></span>
+            <span style="margin-left:10px">~ adam@efrei : sisr</span>
+          </div>
+          <div class="body">
+            <div class="l">$ <span class="k">whoami</span></div>
+            <div class="s">adam.cohen — BTS SIO 1<sup>re</sup> année</div>
+            <div class="l">$ <span class="k">cat</span> <span class="s">/etc/profile</span></div>
+            <div class="c"># formation : EFREI Paris</div>
+            <div class="c"># option    : SISR (infrastructure)</div>
+            <div class="c"># bloc      : support &amp; mise à disposition</div>
+            <div class="l">$ <span class="k">ls</span> <span class="s">competences/</span></div>
+            <div class="s">C1  C7  C11  C14  C17</div>
+            <div class="l">$ <span class="k">grep</span> -c <span class="s">"validée"</span> tableau.csv</div>
+            <div class="s" style="color:var(--accent)">5</div>
+            <div class="l">$ <span class="k">_</span><span style="display:inline-block;width:8px;height:14px;background:var(--accent);vertical-align:middle;margin-left:2px;animation:blink 1.1s steps(2) infinite"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ABOUT -->
+    <section id="about" class="container">
+      <div class="section-head">
+        <div class="left reveal">
+          <span class="mono">// 01 — à propos</span>
+          <h2>Apprendre l'infrastructure,<br/>au-delà des manuels.</h2>
+        </div>
+      </div>
+      <div class="about-grid">
+        <p class="about-text reveal">
+          Passionné par les <strong>réseaux</strong>, l'<strong>administration système</strong> et la <strong>cybersécurité</strong>, je construis ma pratique autour de projets concrets&nbsp;: déploiements <strong>Debian / LAMP</strong>, gestion d'un parc via <strong>GLPI</strong>, mise en ligne de services sur <strong>GitHub Pages</strong> et <strong>Alwaysdata</strong>, méthode <strong>Kanban</strong> sur Trello pour le pilotage. Mon objectif est d'orienter mon parcours vers l'administration de systèmes d'information avec une sensibilité forte pour la sécurité opérationnelle.
+        </p>
+        <div class="facts reveal">
+          <div class="fact"><div class="k">Formation</div><div class="v">BTS SIO — SISR</div></div>
+          <div class="fact"><div class="k">École</div><div class="v">EFREI Paris</div></div>
+          <div class="fact"><div class="k">Année</div><div class="v">1ère année</div></div>
+          <div class="fact"><div class="k">Compétences</div><div class="v">5 documentées</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLEAU DE SYNTHESE -->
+    <section id="tableau" class="container">
+      <div class="section-head">
+        <div class="left reveal">
+          <span class="mono">// 02 — synthèse</span>
+          <h2>Tableau de synthèse.</h2>
+          <p class="about-text" style="margin-top:14px;max-width:640px">Récapitulatif des réalisations professionnelles en cours de formation, cartographié sur les compétences du référentiel BTS SIO. Document remis en support de l'épreuve orale.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn" href="#" data-pdf-fullscreen="assets/pdfs/Tableau_de_synthese.pdf" data-pdf-name="Tableau_de_synthese.pdf">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V3h4M21 7V3h-4M3 17v4h4M21 17v4h-4"/></svg>
+            Plein écran
+          </a>
+          <a class="btn btn-primary" href="assets/pdfs/Tableau_de_synthese.pdf" download>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+            Télécharger PDF
+          </a>
+        </div>
+      </div>
+
+      <div class="pdf-viewer reveal">
+        <div class="pdf-toolbar">
+          <div class="left">
+            <span class="pill">PDF · A4</span>
+            <span class="filename">Tableau_de_synthese.pdf</span>
+            <span style="color:var(--text-dim);font-family:var(--font-mono);font-size:11px">· session 2025/2026</span>
+          </div>
+          <div class="actions">
+            <a class="pdf-tool-btn" href="#" data-pdf-fullscreen="assets/pdfs/Tableau_de_synthese.pdf" data-pdf-name="Tableau_de_synthese.pdf">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg>
+              Plein écran
+            </a>
+            <a class="pdf-tool-btn" href="assets/pdfs/Tableau_de_synthese.pdf" target="_blank" rel="noopener">
+              Ouvrir ↗
+            </a>
+            <a class="pdf-tool-btn primary" href="assets/pdfs/Tableau_de_synthese.pdf" download>
+              ↓ Télécharger
+            </a>
+          </div>
+        </div>
+        <iframe class="pdf-frame" src="assets/pdfs/Tableau_de_synthese.pdf#view=FitH" title="Tableau de synthèse"></iframe>
+      </div>
+    </section>
+
+    <!-- COMPETENCES -->
+    <section id="competences" class="container">
+      <div class="section-head">
+        <div class="left reveal">
+          <span class="mono">// 03 — compétences</span>
+          <h2>Cinq compétences documentées.</h2>
+          <p class="about-text" style="margin-top:14px;max-width:640px">Chaque compétence est documentée par une fiche technique détaillée, accompagnée de captures et de procédures reproductibles.</p>
+        </div>
+      </div>
+
+      <div class="stack">
+        <a class="skill reveal" href="competences/c1.html">
+          <div class="code">C1</div>
+          <div class="titles">
+            <div class="name">Recenser et identifier les ressources numériques</div>
+            <div class="desc">Déploiement d'un serveur GLPI 10 sur Debian 13 et inventaire automatisé d'un parc via les agents.</div>
+          </div>
+          <div class="icon-cell" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          </div>
+          <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </a>
+
+        <a class="skill reveal" href="competences/c7.html">
+          <div class="code">C7</div>
+          <div class="titles">
+            <div class="name">Collecter, suivre et orienter des demandes</div>
+            <div class="desc">Configuration d'un Service Desk GLPI : entités, profils, catégories ITIL et règles d'affectation automatique.</div>
+          </div>
+          <div class="icon-cell" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18v10H7l-4 4z"/><path d="M7 11h10M7 14h6"/></svg>
+          </div>
+          <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </a>
+
+        <a class="skill reveal" href="competences/c11.html">
+          <div class="code">C11</div>
+          <div class="titles">
+            <div class="name">Référencer un service en ligne et mesurer sa visibilité</div>
+            <div class="desc">Mise en ligne d'un site vitrine sur GitHub Pages et instrumentation Google Analytics 4.</div>
+          </div>
+          <div class="icon-cell" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          </div>
+          <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </a>
+
+        <a class="skill reveal" href="competences/c14.html">
+          <div class="code">C14</div>
+          <div class="titles">
+            <div class="name">Planifier les activités</div>
+            <div class="desc">Mise en place d'un tableau Trello en méthode Kanban pour le pilotage du Hackathon en équipe.</div>
+          </div>
+          <div class="icon-cell" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="6" height="16" rx="1.5"/><rect x="11" y="4" width="6" height="10" rx="1.5"/><rect x="19" y="4" width="2" height="6" rx="1"/></svg>
+          </div>
+          <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </a>
+
+        <a class="skill reveal" href="competences/c17.html">
+          <div class="code">C17</div>
+          <div class="titles">
+            <div class="name">Déployer un service</div>
+            <div class="desc">Déploiement d'une même application web dans trois environnements : VM Debian, mutualisé Alwaysdata, GitHub Pages.</div>
+          </div>
+          <div class="icon-cell" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16v10H4z"/><path d="M8 11l-2 1 2 1M16 11l2 1-2 1M11 14l2-4"/></svg>
+          </div>
+          <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div class="foot-col">
+          <div class="nav-brand">
+            <span class="logo-mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5cf2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 18 L10 6 L15 18 M7 14 H13"/>
+                <circle cx="18" cy="8" r="1.5" fill="#5cf2ff"/>
+              </svg>
+            </span>
+            <span class="name-row">
+              <span class="name">Adam Cohen</span>
+              <span class="sep">·</span>
+              <span class="role">BTS SIO · SISR · EFREI</span>
+            </span>
+          </div>
+          <p style="margin-top:14px;color:var(--text-muted);font-size:14px;max-width:380px">Portfolio de compétences — Support et mise à disposition de services informatiques · session 2025/2026.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Contact</h4>
+          <a href="mailto:adamcohenlk@gmail.com">adamcohenlk@gmail.com</a>
+          <a href="#">linkedin.com/in/adam-cohen-57b848354
+</a>
+          <a href="https://github.com/LKAdammm" target="_blank" rel="noopener">github.com/LKAdammm</a>
+        </div>
+        <div class="foot-col">
+          <h4>Compétences</h4>
+          <a href="competences/c1.html">C1 — Ressources numériques</a>
+          <a href="competences/c7.html">C7 — Demandes &amp; tickets</a>
+          <a href="competences/c11.html">C11 — Service en ligne</a>
+          <a href="competences/c14.html">C14 — Planification</a>
+          <a href="competences/c17.html">C17 — Déploiement</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 Adam Cohen · BTS SIO SISR · EFREI</span>
+        <span>// build · v2.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/pdf-viewer.js"></script>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <div id="tweaks-root"></div>
+  <script type="text/babel" src="assets/js/tweaks-panel.jsx"></script>
+  <script type="text/babel" src="assets/js/tweaks.jsx"></script>
+</body>
+</html>
