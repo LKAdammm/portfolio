@@ -6,10 +6,10 @@ Site statique en HTML / CSS / JavaScript vanilla, présentant les compétences v
 
 ## Stack
 
-- HTML5 / CSS3 (custom properties, dark & light mode)
+- HTML5 / CSS3 
 - JavaScript vanilla
 - Google Fonts (Inter, Space Grotesk, JetBrains Mono)
-- Aucun build step — déployable directement en statique
+- Aucun build step - déployable directement en statique
 
 ## Structure
 
